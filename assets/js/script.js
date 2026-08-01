@@ -1,8 +1,38 @@
 $(document).ready(function () {
 
+    // Cursor spotlight tracking
+    $(document).on('mousemove', function (e) {
+        const spotlight = document.getElementById('cursor-spotlight');
+        if (spotlight) {
+            spotlight.style.left = e.clientX + 'px';
+            spotlight.style.top = e.clientY + 'px';
+        }
+    });
+
     $('#menu').click(function () {
         $(this).toggleClass('fa-times');
         $('.navbar').toggleClass('nav-toggle');
+    });
+
+    // Skills Filter Tab Navigation
+    $('.skill-filter-btn').click(function () {
+        $('.skill-filter-btn').removeClass('active');
+        $(this).addClass('active');
+
+        const filter = $(this).attr('data-filter');
+
+        if (filter === 'all') {
+            $('.col-skill-card').removeClass('hide');
+        } else {
+            $('.col-skill-card').each(function () {
+                const category = $(this).attr('data-category');
+                if (category === filter) {
+                    $(this).removeClass('hide');
+                } else {
+                    $(this).addClass('hide');
+                }
+            });
+        }
     });
 
     $(window).on('scroll load', function () {
@@ -225,9 +255,165 @@ srtop.reveal('.experience .timeline .container', { interval: 400 });
 srtop.reveal('.contact .container', { delay: 400 });
 srtop.reveal('.contact .container .form-group', { delay: 400 });
 
-function copyToClipboard(id) {
-    const text = document.getElementById(id).textContent;
-    navigator.clipboard.writeText(text).then(() => {
-        alert(`${id.charAt(0).toUpperCase() + id.slice(1)} copied to clipboard!`);
+function copyToClipboard(text, btn) {
+    let textToCopy = text;
+    const el = document.getElementById(text);
+    if (el) {
+        textToCopy = el.textContent.trim();
+    }
+    navigator.clipboard.writeText(textToCopy).then(() => {
+        if (btn) {
+            const icon = btn.querySelector('i');
+            if (icon) {
+                const originalClass = icon.className;
+                icon.className = 'fas fa-check';
+                btn.style.color = '#10B981';
+                btn.style.borderColor = '#10B981';
+                setTimeout(() => {
+                    icon.className = originalClass;
+                    btn.style.color = '';
+                    btn.style.borderColor = '';
+                }, 1800);
+            }
+        }
+    }).catch(err => {
+        console.error('Copy failed:', err);
     });
+}
+
+// Architecture Modal Logic
+function openArchModal(type) {
+    const titleEl = document.getElementById('arch-modal-title');
+    const bodyEl = document.getElementById('arch-modal-body');
+    const modal = document.getElementById('arch-modal');
+
+    if (type === 'chat') {
+        titleEl.innerHTML = '<i class="fas fa-sitemap"></i> Real-Time Chat App Architecture';
+        bodyEl.innerHTML = `
+            <div class="arch-flow">
+                <div class="arch-step">
+                    <div class="arch-step-num">1</div>
+                    <div class="arch-step-info">
+                        <h4>Angular Frontend & WebSocket Client</h4>
+                        <p>Establishes STOMP WebSocket connection for real-time bi-directional messaging with JWT auth headers.</p>
+                    </div>
+                </div>
+                <div class="arch-step">
+                    <div class="arch-step-num">2</div>
+                    <div class="arch-step-info">
+                        <h4>Spring Boot API Gateway & Microservices</h4>
+                        <p>Handles JWT validation, rate limiting, and dispatches chat events to Apache Kafka message topics.</p>
+                    </div>
+                </div>
+                <div class="arch-step">
+                    <div class="arch-step-num">3</div>
+                    <div class="arch-step-info">
+                        <h4>Apache Kafka Event Stream & PostgreSQL</h4>
+                        <p>Decoupled event broker streams messages to chat consumer services and persists chat history into PostgreSQL.</p>
+                    </div>
+                </div>
+                <div class="arch-step">
+                    <div class="arch-step-num">4</div>
+                    <div class="arch-step-info">
+                        <h4>Google Gemini AI Assistant Integration</h4>
+                        <p>Asynchronous AI worker service integrates Gemini REST API for automated smart chat replies & summaries.</p>
+                    </div>
+                </div>
+            </div>
+        `;
+    } else if (type === 'travel') {
+        titleEl.innerHTML = '<i class="fas fa-sitemap"></i> TravelBuddy System Architecture';
+        bodyEl.innerHTML = `
+            <div class="arch-flow">
+                <div class="arch-step">
+                    <div class="arch-step-num">1</div>
+                    <div class="arch-step-info">
+                        <h4>Next.js 15 Client & Google Maps SDK</h4>
+                        <p>Renders interactive trip route maps, handles live geo-location pins, and collaborative trip itineraries.</p>
+                    </div>
+                </div>
+                <div class="arch-step">
+                    <div class="arch-step-num">2</div>
+                    <div class="arch-step-info">
+                        <h4>Spring Boot Backend Services</h4>
+                        <p>RESTful APIs manage invitation-based group access, itinerary CRUD operations, and security filters.</p>
+                    </div>
+                </div>
+                <div class="arch-step">
+                    <div class="arch-step-num">3</div>
+                    <div class="arch-step-info">
+                        <h4>STOMP WebSockets & PostgreSQL Database</h4>
+                        <p>Streams real-time member locations across group road trip participants with transactional durability.</p>
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
+    modal.classList.add('active');
+}
+
+function closeArchModal() {
+    document.getElementById('arch-modal').classList.remove('active');
+}
+
+// Terminal CLI Logic
+function runTermCmd(cmd) {
+    const termBody = document.getElementById('terminal-body');
+    const input = document.getElementById('terminal-input');
+    
+    if (cmd === 'clear') {
+        termBody.innerHTML = '<p class="term-line"><span class="term-prompt">shivam@backend-node:~$</span> clear</p>';
+        input.value = '';
+        return;
+    }
+
+    let outputHtml = '';
+    const cleanCmd = cmd.toLowerCase().trim();
+
+    if (cleanCmd === 'help') {
+        outputHtml = 'Available commands: <span class="highlight">skills</span>, <span class="highlight">experience</span>, <span class="highlight">projects</span>, <span class="highlight">contact</span>, <span class="highlight">resume</span>, <span class="highlight">clear</span>';
+    } else if (cleanCmd === 'skills') {
+        outputHtml = 'Core Stack: <span class="highlight">Java 17, Spring Boot, Microservices, Apache Kafka, PostgreSQL, Docker, AWS, Kubernetes</span>';
+    } else if (cleanCmd === 'experience') {
+        outputHtml = 'Roles: <span class="highlight">Consultant @ Deloitte</span> (Present) | <span class="highlight">Software Engineer @ FSS</span> (2023-2026)';
+    } else if (cleanCmd === 'projects') {
+        outputHtml = 'Featured: <span class="highlight">Real-Time Chat App (Microservices + Kafka)</span> | <span class="highlight">TravelBuddy (Next.js + WebSockets)</span>';
+    } else if (cleanCmd === 'contact') {
+        outputHtml = 'Contact: Phone <span class="highlight">+91 7704030704</span> | Email <span class="highlight">shivamkumarsingh25032000@gmail.com</span>';
+    } else if (cleanCmd === 'resume') {
+        outputHtml = 'Triggering resume download... <a href="./assets/resume/my_resume.pdf" target="_blank" class="highlight">Download PDF</a>';
+        window.open('./assets/resume/my_resume.pdf', '_blank');
+    } else {
+        outputHtml = `Command not recognized: '<span class="highlight">${cmd}</span>'. Type <span class="highlight">help</span> for commands.`;
+    }
+
+    const newLine = document.createElement('div');
+    newLine.innerHTML = `
+        <p class="term-line"><span class="term-prompt">shivam@backend-node:~$</span> ${cmd}</p>
+        <p class="term-output">${outputHtml}</p>
+    `;
+    termBody.appendChild(newLine);
+    termBody.scrollTop = termBody.scrollHeight;
+    input.value = '';
+}
+
+$(document).ready(function() {
+    $('#terminal-input').on('keypress', function(e) {
+        if (e.which === 13) {
+            const val = $(this).val();
+            if (val) {
+                runTermCmd(val);
+            }
+        }
+    });
+});
+
+// Connect Modal Logic
+function openConnectModal() {
+    document.getElementById('connect-modal').classList.add('active');
+}
+
+function closeConnectModal() {
+    document.getElementById('connect-modal').classList.remove('active');
 }
