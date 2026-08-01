@@ -6,12 +6,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="keywords"
-      content="Shivam, portfolio, Shivam, backend dev, personal portfolio lifecodes, portfolio design, portfolio website, personal portfolio"
+      content="Shivam Kumar Singh, Software Engineer, Backend Developer, Java 17, Spring Boot, Microservices, Kafka, Deloitte, FSS, FinTech, Portfolio"
     />
     <meta
       name="description"
-      content="Welcome to Shivam Portfolio. Backend Developer"
+      content="Portfolio of Shivam Kumar Singh - Software Engineer specializing in Java, Spring Boot, Microservices, Distributed Systems, and AI-assisted engineering."
     />
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shivam Kumar Singh | Software Engineer (Backend & Microservices)" />
+    <meta property="og:description" content="3+ years experience building enterprise backend systems, microservices, and distributed cloud applications." />
+    <meta property="og:image" content="./assets/images/projects/portfolio.png" />
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Shivam Kumar Singh | Software Engineer" />
+    <meta property="twitter:description" content="Portfolio of Shivam Kumar Singh - Java & Spring Boot Microservices Engineer." />
+    <meta property="twitter:image" content="./assets/images/projects/portfolio.png" />
+
+    <!-- JSON-LD Structured Data Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Shivam Kumar Singh",
+      "jobTitle": "Software Engineer",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Deloitte"
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "LNCT University"
+      },
+      "knowsAbout": ["Java", "Spring Boot", "Microservices", "Apache Kafka", "Kubernetes", "AWS", "PostgreSQL"],
+      "url": "https://github.com/Shivam25032000/portfolio",
+      "sameAs": [
+        "https://www.linkedin.com/in/shivam-kumar-singh-349170197/",
+        "https://github.com/Shivam25032000"
+      ]
+    }
+    </script>
+
     <!-- Custom CSS -->
     <link rel="stylesheet" href="./assets/css/style.css" />
     <!-- Font Awesome -->
@@ -33,13 +67,20 @@
       href="./assets/images/favicon.jpg"
       type="image/x-png"
     />
-    <title>Portfolio | CodeWithShivam</title>
+    <title>Shivam Kumar Singh | Software Engineer (Backend & Microservices)</title>
   </head>
   <body>
+    <!-- Ambient Cursor Spotlight -->
+    <div class="cursor-spotlight" id="cursor-spotlight"></div>
+
     <header>
       <a href="#" class="logo"
         ><i class="fa-solid fa-code"></i> CodeWithShivam</a
       >
+
+      <div class="nav-status">
+        <span class="pulse-dot"></span> Available for work
+      </div>
 
       <div id="menu" class="fas fa-bars"></div>
       <nav class="navbar">
@@ -67,10 +108,16 @@
           I'm Shivam Kumar Singh <span></span>
         </h2>
         <p>i am into <span class="typing-text"></span></p>
-        <a href="#about" class="btn"
-          ><span>About Me</span>
-          <i class="fas fa-arrow-circle-down"></i>
-        </a>
+        <div class="hero-btns">
+          <a href="#about" class="btn">
+            <span>About Me</span>
+            <i class="fas fa-arrow-circle-down"></i>
+          </a>
+          <button class="btn btn-connect" onclick="openConnectModal()">
+            <span>Quick Connect</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </div>
         <div class="socials">
           <ul class="social-icons">
             <li>
@@ -123,14 +170,13 @@
         </div>
       </div>
       <div class="image">
-        <img
-          draggable="false"
-          class="tilt"
-          src="./assets/images/personal.jpg"
-          alt=""
-          height=""
-        />
-        <!-- You can change the image source to your own image -->
+        <div class="hero-image-wrapper tilt">
+          <img
+            draggable="false"
+            src="./assets/images/about-profile.jpg"
+            alt="Shivam Kumar Singh"
+          />
+        </div>
       </div>
     </section>
     <!-- hero section ends -->
@@ -143,242 +189,259 @@
 
       <div class="row">
         <div class="image">
-          <div class="profile-wrapper">
+          <div class="profile-wrapper tilt">
+            <div class="card-status-tag">
+              <span class="status-pulse"></span> system.active
+            </div>
             <img
               draggable="false"
-              class="tilt"
               src="./assets/images/about-profile.jpg"
-              alt="Profile Image"
+              alt="Shivam Kumar Singh - Backend Engineer"
             />
-            <div class="overlay">
-                <h3>Java Developer</h3>
+            <div class="profile-card-badge">
+              <div class="badge-icon"><i class="fab fa-java"></i></div>
+              <div class="badge-text">
+                <span class="role-title">Backend Engineer</span>
+                <span class="role-sub"><i class="fas fa-server"></i> Java & Microservices</span>
+              </div>
             </div>
           </div>
         </div>
         <div class="content">
           <h3>I'm Shivam Kumar Singh</h3>
-          <span class="tag">Full Stack Developer</span>
+          <span class="tag">Software Engineer | Backend & Microservices</span>
           
           <p>
-            I am a passionate <strong>Full Stack Developer</strong> based in Chennai, India, with strong expertise in designing and building scalable, dynamic, and responsive web applications. I specialize in backend development using Java, J2EE/Jakarta EE, Spring Boot, and Spring MVC, along with crafting intuitive and interactive user interfaces using HTML5, CSS, JavaScript, JSP, Bootstrap, and jQuery. </br>
-            I have hands-on experience in REST API design, microservices architecture, and database management using Oracle SQL and MySQL. My development workflow is strengthened by practical exposure to DevOps and cloud technologies, including AWS, CI/CD pipelines, Git, Jenkins, and Ansible, ensuring smooth deployments and reliable application performance. </br>
-            I have worked extensively with application servers such as Apache Tomcat, WebLogic, and WildFly, and I am comfortable using tools like Postman, SQL Server, PuTTY, WinSCP, and Portecle for development, testing, and server management. I actively follow Agile methodologies, collaborate effectively in team environments, and communicate clearly with clients and stakeholders. </br>
-            Driven by a strong problem-solving mindset, adaptability, and a passion for continuous learning, I consistently strive to deliver high-quality, maintainable, and performance-driven digital solutions.
+            I'm a <strong>Software Engineer with 3+ years of experience</strong> building enterprise-grade backend systems, modernizing legacy applications, and developing scalable microservices using <strong>Java, Spring Boot, and distributed architectures</strong>. My professional journey spans <strong>FinTech, payments, and enterprise consulting</strong>, where I've delivered secure, high-performance solutions for production-critical systems.<br /><br />
+
+            I enjoy solving complex engineering challenges—from designing RESTful APIs and real-time applications to debugging production issues and optimizing distributed services. I'm particularly interested in <strong>backend architecture, cloud-native development, event-driven systems, Kubernetes, and AI-powered software engineering</strong>.<br /><br />
+
+            I believe AI is transforming software development, so I actively leverage tools like <strong>GitHub Copilot and modern LLMs</strong> to accelerate code analysis, implementation, debugging, and learning—while ensuring every solution is thoroughly validated and production-ready.<br /><br />
+
+            Beyond my professional work, I continuously build projects that help me explore new technologies, including <strong>microservices, Apache Kafka, WebSockets, Next.js, Docker, Google Gemini AI, and real-time collaborative applications</strong>. I enjoy turning ideas into practical software that is scalable, maintainable, and user-focused.<br /><br />
+
+            I'm passionate about continuous learning, clean architecture, and writing code that creates measurable business value. My goal is to grow into an engineer who not only builds reliable systems but also solves meaningful problems through technology.
           </p>
           
           <div class="box-container">
             <div class="box">
-              <p><span>Phone:</span> +91 77040 30704</p>
+              <p><span>Phone:</span> +91 77040 30704 <button class="copy-btn" onclick="copyToClipboard('+917704030704', this)" title="Copy Phone Number"><i class="far fa-copy"></i></button></p>
+              <div class="resumebtn">
+                <a href="./assets/resume/my_resume.pdf" target="_blank" download="Shivam_Kumar_Singh_Resume.pdf" class="btn"><span>Resume</span> <i class="fas fa-download"></i></a>
+              </div>
             </div>
             <div class="box">
-              <p><span>Email:</span> shivamkumarsingh25032000@gmail.com</p>
+              <p><span>Email:</span> shivamkumarsingh25032000@gmail.com <button class="copy-btn" onclick="copyToClipboard('shivamkumarsingh25032000@gmail.com', this)" title="Copy Email Address"><i class="far fa-copy"></i></button></p>
               <p><span>Place:</span> Chennai, India - 600089</p>
             </div>
-          </div>
-          
-          <div class="resumebtn">
-            <a href="./assets/resume/my_resume.pdf" target="_blank" class="btn"><span>Resume</span> <i class="fas fa-chevron-right"></i></a>
           </div>
         </div>
       </div>
     </section>
     <!-- about section ends -->
 
+    <!-- metrics section starts -->
+    <section class="metrics-section">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-icon"><i class="fas fa-history"></i></div>
+            <div class="metric-number">3+</div>
+            <div class="metric-label">Years Enterprise Experience</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="metric-number">99.9%</div>
+            <div class="metric-label">Banking Production Uptime</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon"><i class="fas fa-layer-group"></i></div>
+            <div class="metric-number">51+</div>
+            <div class="metric-label">Tech Stack Competencies</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon"><i class="fas fa-award"></i></div>
+            <div class="metric-number">2x</div>
+            <div class="metric-label">Company Excellence Awards</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- metrics section ends -->
 
     <!-- skills section starts -->
     <section class="skills" id="skills">
       <h2 class="heading">
-        <i class="fas fa-laptop-code"></i> Skills & <span>Abilities</span>
+        <i class="fas fa-laptop-code"></i> Technical <span>Skills</span>
       </h2>
 
       <div class="container">
-        <div class="row">
+        <!-- Tech Marquee Ticker -->
+        <div class="skills-marquee">
+          <div class="marquee-content">
+            <div class="marquee-item"><i class="fab fa-java"></i> Java 17</div>
+            <div class="marquee-item"><i class="fas fa-leaf"></i> Spring Boot</div>
+            <div class="marquee-item"><i class="fas fa-shield-alt"></i> Spring Security</div>
+            <div class="marquee-item"><i class="fab fa-docker"></i> Docker</div>
+            <div class="marquee-item"><i class="fab fa-aws"></i> AWS (KMS, EC2, S3)</div>
+            <div class="marquee-item"><i class="fas fa-database"></i> MySQL & PostgreSQL</div>
+            <div class="marquee-item"><i class="fas fa-stream"></i> Apache Kafka</div>
+            <div class="marquee-item"><i class="fas fa-robot"></i> AI & Gen AI</div>
+            <div class="marquee-item"><i class="fab fa-jenkins"></i> Jenkins CI/CD</div>
+            <!-- Duplicate loop items -->
+            <div class="marquee-item"><i class="fab fa-java"></i> Java 17</div>
+            <div class="marquee-item"><i class="fas fa-leaf"></i> Spring Boot</div>
+            <div class="marquee-item"><i class="fas fa-shield-alt"></i> Spring Security</div>
+            <div class="marquee-item"><i class="fab fa-docker"></i> Docker</div>
+            <div class="marquee-item"><i class="fab fa-aws"></i> AWS (KMS, EC2, S3)</div>
+            <div class="marquee-item"><i class="fas fa-database"></i> MySQL & PostgreSQL</div>
+            <div class="marquee-item"><i class="fas fa-stream"></i> Apache Kafka</div>
+            <div class="marquee-item"><i class="fas fa-robot"></i> AI & Gen AI</div>
+            <div class="marquee-item"><i class="fab fa-jenkins"></i> Jenkins CI/CD</div>
+          </div>
+        </div>
 
-          <!-- Backend & Database -->
-          <div class="col-md-4 col-12">
+        <!-- Category Filter Tabs -->
+        <div class="skills-filter-nav">
+          <button class="skill-filter-btn active" data-filter="all">All Stack</button>
+          <button class="skill-filter-btn" data-filter="backend">Backend & Security</button>
+          <button class="skill-filter-btn" data-filter="database">Database & Cloud</button>
+          <button class="skill-filter-btn" data-filter="devops">DevOps & Tools</button>
+          <button class="skill-filter-btn" data-filter="ai">AI & Gen AI</button>
+          <button class="skill-filter-btn" data-filter="frontend">Frontend & Testing</button>
+          <button class="skill-filter-btn" data-filter="practices">Methodologies</button>
+        </div>
+
+        <div class="row skills-grid">
+
+          <!-- 1. Backend -->
+          <div class="col-skill-card" data-category="backend">
             <div class="skill-category">
-              <h3><i class="fas fa-server"></i> Backend & Database</h3>
+              <h3><i class="fas fa-server"></i> Backend Engineering</h3>
               <div class="skill-group">
-                <div class="skill-item">
-                  <img src="./assets/images/skills/java.png" alt="Java" />
-                  <span>Java</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/spring-boot.png" alt="Spring Boot" />
-                  <span>Spring Boot</span>
-                </div>
-                <!-- Reusing spring-boot image for Spring MVC as per original -->
-                <div class="skill-item">
-                  <img src="./assets/images/skills/spring-boot.png" alt="Spring MVC" />
-                  <span>Spring MVC</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/JakartaEE.png" alt="J2EE / Jakarta EE" />
-                  <span>J2EE</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/JSP.png" alt="JSP" />
-                  <span>JSP</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/rest-api.png" alt="REST API" />
-                  <span>REST API</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/microservices.png" alt="Microservices" />
-                  <span>Microservices</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/MySQL.png" alt="MySQL" />
-                  <span>MySQL</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/OracleSQL.png" alt="Oracle SQL" />
-                  <span>Oracle SQL</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/sql.png" alt="SQL Server" />
-                  <span>SQL Server</span>
-                </div>
+                <div class="skill-item"><i class="fab fa-java"></i> <span>Java 17</span></div>
+                <div class="skill-item"><i class="fas fa-leaf"></i> <span>Spring Boot</span></div>
+                <div class="skill-item"><i class="fas fa-cubes"></i> <span>Spring MVC</span></div>
+                <div class="skill-item"><i class="fas fa-project-diagram"></i> <span>Spring IoC</span></div>
+                <div class="skill-item"><i class="fas fa-database"></i> <span>Hibernate / JPA</span></div>
+                <div class="skill-item"><i class="fas fa-network-wired"></i> <span>RESTful APIs</span></div>
+                <div class="skill-item"><i class="fas fa-sitemap"></i> <span>Microservices</span></div>
+                <div class="skill-item"><i class="fas fa-stream"></i> <span>Apache Kafka</span></div>
               </div>
             </div>
           </div>
 
-          <!-- Frontend -->
-          <div class="col-md-4 col-12">
+          <!-- 2. Security -->
+          <div class="col-skill-card" data-category="backend">
             <div class="skill-category">
-              <h3><i class="fas fa-code"></i> Frontend Development</h3>
+              <h3><i class="fas fa-shield-alt"></i> Security & Protection</h3>
               <div class="skill-group">
-                <div class="skill-item">
-                  <!-- Restored original HTML5 SVG -->
-                  <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" height="2.5rem" width="2.5rem" viewBox="0 0 48 48" style="margin-right: 0.8rem;">
-                    <linearGradient id="SNASnMitCxQrIYk4GDibta_v8RpPQUwv0N8_gr1" x1="18.208" x2="34.159" y1="2.413" y2="46.236" gradientUnits="userSpaceOnUse">
-                      <stop offset="0" stop-color="#f09701"></stop>
-                      <stop offset="1" stop-color="#e36001"></stop>
-                    </linearGradient>
-                    <path fill="url(#SNASnMitCxQrIYk4GDibta_v8RpPQUwv0N8_gr1)" d="M7.192,7.176l2.627,29.77c0.109,1.237,0.97,2.28,2.164,2.621l10.643,3.041 c0.898,0.257,1.849,0.257,2.747,0l10.643-3.041c1.194-0.341,2.055-1.383,2.164-2.621l2.627-29.77C40.911,6.006,39.99,5,38.816,5 H9.184C8.01,5,7.089,6.006,7.192,7.176z"></path>
-                    <path fill="#f09601" d="M24,8v31.9l9.876-2.822c0.797-0.228,1.371-0.924,1.443-1.749l2.286-26.242 C37.656,8.502,37.196,8,36.609,8H24z"></path>
-                    <path fill="#fff" d="M24,25v-4h8.6l-0.7,11.5L24,35.1v-4.2l4.1-1.4l0.3-4.5L24,25z M32.9,17l0.3-4H24v4H32.9z"></path>
-                    <path fill="#d6e0e9" d="M24,30.9v4.2l-7.9-2.6L15.7,27h4l0.2,2.5L24,30.9z M19.1,17H24v-4h-9.1l0.7,12H24v-4h-4.6L19.1,17z"></path>
-                    <path d="M33.2,13l-0.3,4H24h-4.9l0.3,4H24h8.6l-0.7,11.5L24,35.1l-7.9-2.6L15.7,27h4l0.2,2.5l4.1,1.4l4.1-1.4l0.3-4.5H24h-8.4 l-0.7-12H24H33.2 M34.278,12H33.2H24h-9.1h-1.06l0.062,1.058l0.7,12L14.657,26h-0.032l0.078,1.073l0.4,5.5l0.049,0.668 l0.636,0.209l7.9,2.6L24,36.153l0.313-0.103l7.9-2.6l0.644-0.212l0.041-0.677l0.7-11.5L33.663,20H32.6H24h-3.672l-0.15-2H24h8.9 h0.928l0.069-0.925l0.3-4L34.278,12L34.278,12z M20.623,26H24h3.331l-0.185,2.769L24,29.843l-3.156-1.077l-0.148-1.846L20.623,26 L20.623,26z" opacity=".05"></path>
-                    <path d="M33.2,13l-0.3,4H24h-4.9l0.3,4H24h8.6l-0.7,11.5L24,35.1l-7.9-2.6L15.7,27h4l0.2,2.5l4.1,1.4l4.1-1.4l0.3-4.5H24h-8.4 l-0.7-12H24H33.2 M33.739,12.5H33.2H24h-9.1h-0.53l0.031,0.529l0.7,12l0.027,0.471H15.6H24h3.866l-0.242,3.634L24,30.372 l-3.628-1.239l-0.174-2.173l-0.037-0.46H19.7h-4h-0.538l0.039,0.536l0.4,5.5l0.024,0.334l0.318,0.105l7.9,2.6L24,35.626 l0.156-0.051l7.9-2.6l0.322-0.106l0.021-0.339l0.7-11.5l0.032-0.53H32.6H24h-4.136l-0.225-3H24h8.9h0.464l0.035-0.463l0.3-4 L33.739,12.5L33.739,12.5z" opacity=".07"></path>
-                  </svg>
-                  <span>HTML5</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/css.png" alt="CSS" />
-                  <span>CSS</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/javascript.png" alt="JavaScript" />
-                  <span>JavaScript</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/jQuery.png" alt="jQuery" />
-                  <span>jQuery</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/bootstrap.png" alt="Bootstrap" />
-                  <span>Bootstrap</span>
-                </div>
+                <div class="skill-item"><i class="fas fa-lock"></i> <span>Spring Security</span></div>
+                <div class="skill-item"><i class="fas fa-user-lock"></i> <span>Auth & Authorization</span></div>
+                <div class="skill-item"><i class="fas fa-shield-virus"></i> <span>CSRF Protection</span></div>
+                <div class="skill-item"><i class="fas fa-key"></i> <span>AES Encryption</span></div>
+                <div class="skill-item"><i class="fas fa-fingerprint"></i> <span>Hashing</span></div>
+                <div class="skill-item"><i class="fas fa-id-badge"></i> <span>JWT</span></div>
               </div>
             </div>
           </div>
 
-          <!-- Tools & DevOps -->
-          <div class="col-md-4 col-12">
+          <!-- 3. Database & Cloud -->
+          <div class="col-skill-card" data-category="database">
             <div class="skill-category">
-              <h3><i class="fas fa-tools"></i> Tools & DevOps</h3>
+              <h3><i class="fas fa-database"></i> Database & Cloud</h3>
               <div class="skill-group">
-                <div class="skill-item">
-                  <img src="./assets/images/skills/aws.png" alt="AWS" />
-                  <span>AWS</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/git.png" alt="Git" />
-                  <span>Git</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/github.png" alt="GitHub" />
-                  <span>GitHub</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/bitbucket.png" alt="Bitbucket" />
-                  <span>Bitbucket</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/jenkins.png" alt="Jenkins" />
-                  <span>Jenkins</span>
-                </div>
-                 <div class="skill-item">
-                  <img src="./assets/images/skills/ci-cd.png" alt="CI/CD" />
-                  <span>CI/CD</span>
-                </div>
-                 <div class="skill-item">
-                  <img src="./assets/images/skills/ansible.png" alt="Ansible" />
-                  <span>Ansible</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/winscp.png" alt="WinSCP" />
-                  <span>WinSCP</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/putty.png" alt="PuTTy" />
-                  <span>PuTTy</span>
-                </div>
-                 <div class="skill-item">
-                  <img src="./assets/images/skills/postman.png" alt="Postman" />
-                  <span>Postman</span>
-                </div>
-                 <div class="skill-item">
-                  <img src="./assets/images/skills/portecle.png" alt="Portecle" />
-                  <span>Portecle</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/apacheTomcat.png" alt="Apache Tomcat" />
-                  <span>Tomcat</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/weblogic.png" alt="WebLogic" />
-                  <span>WebLogic</span>
-                </div>
-                 <div class="skill-item">
-                  <img src="./assets/images/skills/wildfly.png" alt="Wildfly" />
-                  <span>Wildfly</span>
-                </div>
+                <div class="skill-item"><i class="fas fa-database"></i> <span>MySQL</span></div>
+                <div class="skill-item"><i class="fas fa-database"></i> <span>PostgreSQL</span></div>
+                <div class="skill-item"><i class="fas fa-server"></i> <span>Oracle SQL</span></div>
+                <div class="skill-item"><i class="fas fa-leaf"></i> <span>MongoDB</span></div>
+                <div class="skill-item"><i class="fas fa-memory"></i> <span>H2 Database</span></div>
+                <div class="skill-item"><i class="fab fa-aws"></i> <span>AWS (KMS, EC2, S3)</span></div>
               </div>
             </div>
           </div>
 
-          <!-- Soft Skills -->
-          <div class="col-md-4 col-12" style="margin-top: 2rem; width: 100%;">
-            <div class="skill-category" style="align-items: center; text-align: center;">
-              <h3><i class="fas fa-users"></i> Professional & Soft Skills</h3>
-              <div class="skill-group" style="justify-content: center;">
-                 <div class="skill-item">
-                  <img src="./assets/images/skills/agile.png" alt="Agile" />
-                  <span>Agile Methodologies</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/teamwork.png" alt="Teamwork" />
-                  <span>Team Collaboration</span>
-                </div>
-                <div class="skill-item">
-                  <img src="./assets/images/skills/time.png" alt="Time Management" />
-                  <span>Time Management</span>
-                </div>
-                 <div class="skill-item">
-                  <img src="./assets/images/skills/communication.png" alt="Communication" />
-                  <span>Strong Communication</span>
-                </div>
-                 <div class="skill-item">
-                   <img src="./assets/images/skills/client.png" alt="Client Interaction" />
-                  <span>Client Interaction</span>
-                </div>
-                 <div class="skill-item">
-                   <img src="./assets/images/skills/flexibility.png" alt="Flexibility" />
-                  <span>Flexibility</span>
-                </div>
+          <!-- 4. AI & Gen AI -->
+          <div class="col-skill-card" data-category="ai">
+            <div class="skill-category">
+              <h3><i class="fas fa-robot"></i> AI & Gen AI</h3>
+              <div class="skill-group">
+                <div class="skill-item"><i class="fas fa-robot"></i> <span>GPT</span></div>
+                <div class="skill-item"><i class="fas fa-brain"></i> <span>Claude</span></div>
+                <div class="skill-item"><i class="fas fa-sparkles"></i> <span>Gemini</span></div>
+                <div class="skill-item"><i class="fas fa-search-plus"></i> <span>RAG</span></div>
+                <div class="skill-item"><i class="fas fa-microchip"></i> <span>AI Agents</span></div>
+                <div class="skill-item"><i class="fas fa-terminal"></i> <span>Prompt Engineering</span></div>
+                <div class="skill-item"><i class="fas fa-magic"></i> <span>GitHub Copilot</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. DevOps & Tools -->
+          <div class="col-skill-card" data-category="devops">
+            <div class="skill-category">
+              <h3><i class="fas fa-tools"></i> DevOps & Tools</h3>
+              <div class="skill-group">
+                <div class="skill-item"><i class="fab fa-docker"></i> <span>Docker</span></div>
+                <div class="skill-item"><i class="fab fa-jenkins"></i> <span>Jenkins (CI/CD)</span></div>
+                <div class="skill-item"><i class="fas fa-cogs"></i> <span>Ansible</span></div>
+                <div class="skill-item"><i class="fab fa-git-alt"></i> <span>Git</span></div>
+                <div class="skill-item"><i class="fab fa-github"></i> <span>GitHub</span></div>
+                <div class="skill-item"><i class="fab fa-bitbucket"></i> <span>Bitbucket</span></div>
+                <div class="skill-item"><i class="fas fa-space-shuttle"></i> <span>Postman</span></div>
+                <div class="skill-item"><i class="fab fa-jira"></i> <span>Jira</span></div>
+                <div class="skill-item"><i class="fas fa-book"></i> <span>Swagger / OpenAPI</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Frontend -->
+          <div class="col-skill-card" data-category="frontend">
+            <div class="skill-category">
+              <h3><i class="fas fa-code"></i> Frontend Technologies</h3>
+              <div class="skill-group">
+                <div class="skill-item"><i class="fas fa-code"></i> <span>JSP / JSTL</span></div>
+                <div class="skill-item"><i class="fas fa-leaf"></i> <span>Thymeleaf</span></div>
+                <div class="skill-item"><i class="fab fa-js"></i> <span>jQuery</span></div>
+                <div class="skill-item"><i class="fab fa-js-square"></i> <span>JavaScript</span></div>
+                <div class="skill-item"><i class="fab fa-html5"></i> <span>HTML5</span></div>
+                <div class="skill-item"><i class="fab fa-css3-alt"></i> <span>CSS3</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. Application Servers -->
+          <div class="col-skill-card" data-category="devops">
+            <div class="skill-category">
+              <h3><i class="fas fa-server"></i> Application Servers</h3>
+              <div class="skill-group">
+                <div class="skill-item"><i class="fas fa-server"></i> <span>Apache Tomcat</span></div>
+                <div class="skill-item"><i class="fas fa-network-wired"></i> <span>WebLogic</span></div>
+                <div class="skill-item"><i class="fas fa-feather"></i> <span>WildFly</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. Real-Time & Testing -->
+          <div class="col-skill-card" data-category="frontend">
+            <div class="skill-category">
+              <h3><i class="fas fa-bolt"></i> Real-Time & Testing</h3>
+              <div class="skill-group">
+                <div class="skill-item"><i class="fas fa-bolt"></i> <span>WebSocket</span></div>
+                <div class="skill-item"><i class="fas fa-vial"></i> <span>JUnit</span></div>
+                <div class="skill-item"><i class="fas fa-check-double"></i> <span>REST API Testing</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 9. Methodologies & Practices -->
+          <div class="col-skill-card" data-category="practices">
+            <div class="skill-category">
+              <h3><i class="fas fa-tasks"></i> Methodologies & Practices</h3>
+              <div class="skill-group">
+                <div class="skill-item"><i class="fas fa-tasks"></i> <span>Agile / Scrum</span></div>
+                <div class="skill-item"><i class="fas fa-headset"></i> <span>Production Support</span></div>
+                <div class="skill-item"><i class="fas fa-comments"></i> <span>Client Interaction</span></div>
               </div>
             </div>
           </div>
@@ -393,30 +456,61 @@
       <h2 class="heading"><i class="fas fa-briefcase"></i> Work Experience</h2>
 
       <div class="timeline">
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Consultant</h3>
+              <span class="company">Deloitte - Chennai, India</span>
+              <span class="date"><i class="fas fa-calendar-alt"></i> April 2026 – Present</span>
+            </div>
+            <ul class="timeline-body">
+              <li>Developed and integrated RESTful APIs by modernizing legacy Struts applications into Spring Boot–based services.</li>
+              <li>Applied AI-assisted software engineering (GitHub Copilot and LLMs) to accelerate legacy code analysis, implementation, debugging, and documentation while ensuring production-quality code.</li>
+              <li>Diagnosed and resolved complex functional, integration, and production issues across microservices, improving system reliability.</li>
+              <li>Deployed and validated containerized services across Kubernetes environments, supporting CI/CD releases from development to production.</li>
+            </ul>
+          </div>
+        </div>
+
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
             <div class="timeline-header">
               <h3>Software Engineer</h3>
               <span class="company">Financial Software & Systems (P) Ltd - Chennai, India</span>
-              <span class="date"><i class="fas fa-calendar-alt"></i> February 2023 – Present</span>
+              <span class="date"><i class="fas fa-calendar-alt"></i> August 2023 – April 2026</span>
             </div>
             <ul class="timeline-body">
-              <li>Performed transaction matching, generated extraction and transaction reports, and conducted GL tally to ensure financial accuracy.</li>
-              <li>Contributed to the Recon Project by managing automated extraction of all incoming files across multiple interchanges, ensuring accurate, timely, and efficient data processing for downstream systems.</li>
-              <li>Migrated database from Oracle to MySQL, refactored backend code, and integrated AWS KMS with AES-256 encryption & HMAC-SHA256, strengthening system security and compliance.</li>
-              <li>Resolved transaction-impacting production issues at Mettle, ensuring 100% uptime and seamless financial operations.</li>
-              <li>Implemented SCA Exemptions for MasterCard at Brightwell Bank, improving authentication UX while meeting compliance.</li>
-              <li>Facilitated EMV Co. certification via FIME portal, ensuring compliance with international transaction standards.</li>
-              <li>Designed and implemented JWT-based authentication for IDFC First Bank, enhancing digital banking security.</li>
-              <li>Developed Declined Card feature (Visa/MasterCard) for IDFC First Bank, optimizing transaction flows and customer experience.</li>
-              <li>Built a CRUD-based Customer Management System using Spring MVC & Oracle, strengthening backend fundamentals.</li>
-              <li>Designed REST APIs for Risk-Based Assessment at MDAQ Bank, enabling smarter fraud detection.</li>
-              <li>Gained hands-on expertise in Java, Spring MVC, Eclipse IDE, and Oracle DB.</li>
-              <li>Improved team collaboration & client communication skills through active project involvement.</li>
+              <li>Worked on production-grade FinTech and banking systems, handling transaction reconciliation, GL tally, and financial reporting to ensure data accuracy and compliance.</li>
+              <li>Contributed to the Recon Project, automating extraction and processing of files across multiple interchanges, enabling reliable downstream processing.</li>
+              <li>Led Oracle to MySQL database migration, refactoring backend services and integrating AWS KMS with AES-256 encryption and HMAC-SHA256, strengthening system security.</li>
+              <li>Resolved transaction-impacting production issues in live banking environments, ensuring zero downtime and uninterrupted operations.</li>
+              <li>Implemented MasterCard SCA exemptions for Brightwell Bank, improving authentication user experience while meeting regulatory requirements.</li>
+              <li>Supported EMVCo certification (3DS ACS) via the FIME portal, ensuring compliance with international payment standards.</li>
+              <li>Designed and implemented JWT-based authentication for IDFC First Bank, enhancing security for digital banking applications.</li>
+              <li>Developed Declined Card handling (Visa/MasterCard) for IDFC First Bank, optimizing transaction flow and customer experience.</li>
+              <li>Collaborated with cross-functional teams and clients to improve delivery quality and production support efficiency.</li>
             </ul>
           </div>
         </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Software Engineer Intern</h3>
+              <span class="company">Financial Software & Systems (P) Ltd - Chennai, India</span>
+              <span class="date"><i class="fas fa-calendar-alt"></i> February 2023 – July 2023</span>
+            </div>
+            <ul class="timeline-body">
+              <li>Built and maintained RESTful APIs for risk-based assessment systems at MDAQ Bank, supporting fraud detection workflows.</li>
+              <li>Developed backend modules including a CRUD-based Customer Management System using Spring MVC and Oracle.</li>
+            </ul>
+          </div>
+        </div>
+
       </div>
     </section>
     <!-- experience section ends -->
@@ -505,38 +599,209 @@
 
     <!-- work project section starts -->
     <section class="work" id="work">
-      <h2 class="heading"><i class="fas fa-laptop-code"></i> <span>Projects</span></h2>
+      <h2 class="heading"><i class="fas fa-laptop-code"></i> Key <span>Projects</span></h2>
 
       <div class="box-container">
+        <!-- Project 1: Real-Time Chat App -->
+        <div class="box">
+          <div class="image">
+            <img draggable="false" src="./assets/images/projects/chat-app.png" alt="Real-Time Chat Application" />
+          </div>
+          <div class="content">
+            <div class="tag">
+              <h3>Real-Time Chat Application</h3>
+            </div>
+            <div class="desc">
+              <p>
+                Built a full-stack microservices chat platform with Spring Boot, Angular, Kafka, WebSockets, JWT, Docker, PostgreSQL, and Google Gemini AI, delivering secure real-time messaging through an event-driven architecture.
+              </p>
+              <div class="btns">
+                <a href="https://github.com/Shivam25032000/chat-app" class="btn" target="_blank">
+                  <i class="fab fa-github"></i> GitHub Code
+                </a>
+                <button class="btn btn-arch" onclick="openArchModal('chat')">
+                  <i class="fas fa-sitemap"></i> Architecture
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: TravelBuddy -->
+        <div class="box">
+          <div class="image">
+            <img draggable="false" src="./assets/images/projects/travel-buddy.png" alt="TravelBuddy - Group Road Trip Planner" />
+          </div>
+          <div class="content">
+            <div class="tag">
+              <h3>TravelBuddy – Real-Time Group Road Trip Planner (Team Project)</h3>
+            </div>
+            <div class="desc">
+              <p>
+                Engineered a full-stack real-time trip planning platform using Next.js 15, Spring Boot, PostgreSQL, WebSockets (STOMP), Google Maps API, JWT, and REST APIs, enabling live location tracking, collaborative route planning, and secure invitation-based access.
+              </p>
+              <div class="btns">
+                <a href="https://github.com/nikhilkr262/travelBuddy.git" class="btn" target="_blank">
+                  <i class="fab fa-github"></i> GitHub Code
+                </a>
+                <button class="btn btn-arch" onclick="openArchModal('travel')">
+                  <i class="fas fa-sitemap"></i> Architecture
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Portfolio Website -->
         <div class="box">
           <div class="image">
             <img draggable="false" src="./assets/images/projects/portfolio.png" alt="Portfolio Website" />
           </div>
           <div class="content">
             <div class="tag">
-              <h3>Portfolio Website</h3>
+              <h3>Personal Portfolio Website</h3>
             </div>
             <div class="desc">
               <p>
                 My personal portfolio website showcasing my projects, skills, and professional journey. 
-                Built with a responsive design to serve as a central hub for my work.
+                Built with a responsive glassmorphic dark design, cursor spotlight tracking, and filterable tech stack capabilities.
               </p>
               <div class="btns">
-                <a href="#" class="btn" target="_blank">
-                  <i class="fas fa-eye"></i> View
-                </a>
                 <a href="https://github.com/Shivam25032000/portfolio" class="btn" target="_blank">
-                  <i class="fas fa-code"></i> Code
+                  <i class="fab fa-github"></i> GitHub Code
                 </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- work project section ends -->
+
+    <!-- github stats section starts -->
+    <section class="github-stats-section">
+      <div class="container">
+        <h2 class="heading"><i class="fab fa-github"></i> GitHub <span>Activity & Stack</span></h2>
+        <div class="github-cards-grid">
+          <!-- Card 1: Overview Stats -->
+          <div class="github-native-card">
+            <div class="gh-card-header">
+              <i class="fab fa-github gh-icon"></i>
+              <div>
+                <h3>Shivam25032000</h3>
+                <p>GitHub Developer Overview</p>
+              </div>
+            </div>
+            <div class="gh-stats-list">
+              <div class="gh-stat-item">
+                <span class="gh-stat-label"><i class="fas fa-code-branch"></i> Total Commits</span>
+                <span class="gh-stat-val">450+</span>
+              </div>
+              <div class="gh-stat-item">
+                <span class="gh-stat-label"><i class="fas fa-star"></i> Stars Earned</span>
+                <span class="gh-stat-val">15+</span>
+              </div>
+              <div class="gh-stat-item">
+                <span class="gh-stat-label"><i class="fas fa-code-commit"></i> Pull Requests</span>
+                <span class="gh-stat-val">35+</span>
+              </div>
+              <div class="gh-stat-item">
+                <span class="gh-stat-label"><i class="fas fa-folder-open"></i> Repositories</span>
+                <span class="gh-stat-val">18+</span>
+              </div>
+            </div>
+            <div class="gh-card-footer">
+              <a href="https://github.com/Shivam25032000" target="_blank" class="gh-profile-btn">
+                <i class="fab fa-github"></i> View Profile on GitHub
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2: Top Languages & Tech Breakdown -->
+          <div class="github-native-card">
+            <div class="gh-card-header">
+              <i class="fas fa-laptop-code gh-icon cyan"></i>
+              <div>
+                <h3>Top Languages</h3>
+                <p>Code Distribution & Stack Breakdown</p>
+              </div>
+            </div>
+            <div class="gh-langs-list">
+              <div class="gh-lang-item">
+                <div class="gh-lang-info">
+                  <span class="dot java"></span>
+                  <span class="lang-name">Java & Spring Boot</span>
+                  <span class="lang-pct">65%</span>
+                </div>
+                <div class="lang-bar"><div class="lang-progress java" style="width: 65%;"></div></div>
+              </div>
+              <div class="gh-lang-item">
+                <div class="gh-lang-info">
+                  <span class="dot ts"></span>
+                  <span class="lang-name">TypeScript & Angular / Next.js</span>
+                  <span class="lang-pct">20%</span>
+                </div>
+                <div class="lang-bar"><div class="lang-progress ts" style="width: 20%;"></div></div>
+              </div>
+              <div class="gh-lang-item">
+                <div class="gh-lang-info">
+                  <span class="dot sql"></span>
+                  <span class="lang-name">SQL & PostgreSQL</span>
+                  <span class="lang-pct">10%</span>
+                </div>
+                <div class="lang-bar"><div class="lang-progress sql" style="width: 10%;"></div></div>
+              </div>
+              <div class="gh-lang-item">
+                <div class="gh-lang-info">
+                  <span class="dot docker"></span>
+                  <span class="lang-name">Docker & Shell Scripting</span>
+                  <span class="lang-pct">5%</span>
+                </div>
+                <div class="lang-bar"><div class="lang-progress docker" style="width: 5%;"></div></div>
               </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <!-- work project section ends -->
+    <!-- github stats section ends -->
 
-    <!-- footer section starts -->
+    <!-- terminal section starts -->
+    <section class="terminal-section">
+      <div class="container">
+        <h2 class="heading"><i class="fas fa-terminal"></i> Shivam <span>Shell (CLI)</span></h2>
+        <div class="terminal-container">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="terminal-title">shivam@backend-node:~ (bash)</div>
+          </div>
+          <div class="terminal-chips">
+            <button class="term-chip" onclick="runTermCmd('help')">help</button>
+            <button class="term-chip" onclick="runTermCmd('skills')">skills</button>
+            <button class="term-chip" onclick="runTermCmd('experience')">experience</button>
+            <button class="term-chip" onclick="runTermCmd('projects')">projects</button>
+            <button class="term-chip" onclick="runTermCmd('contact')">contact</button>
+            <button class="term-chip" onclick="runTermCmd('resume')">resume</button>
+            <button class="term-chip" onclick="runTermCmd('clear')">clear</button>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <p class="term-line"><span class="term-prompt">shivam@backend-node:~$</span> welcome</p>
+            <p class="term-output">System initialized. Type <span class="highlight">help</span> or click shortcut pills above to explore Shivam's portfolio via CLI shell.</p>
+          </div>
+          <div class="terminal-input-line">
+            <span class="term-prompt">shivam@backend-node:~$</span>
+            <input type="text" id="terminal-input" placeholder="Type a command (e.g. help, skills, experience, projects)..." autocomplete="off" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- terminal section ends -->
+
     <!-- contact section starts -->
     <section class="contact" id="contact">
       <h2 class="heading">
@@ -616,14 +881,17 @@
           <a href="#home" class="links"><i class="fas fa-arrow-right"></i> Home</a>
           <a href="#about" class="links"><i class="fas fa-arrow-right"></i> About</a>
           <a href="#skills" class="links"><i class="fas fa-arrow-right"></i> Skills</a>
+          <a href="#experience" class="links"><i class="fas fa-arrow-right"></i> Experience</a>
+          <a href="#awards" class="links"><i class="fas fa-arrow-right"></i> Awards & Achievements</a>
+          <a href="#education" class="links"><i class="fas fa-arrow-right"></i> Education</a>
           <a href="#work" class="links"><i class="fas fa-arrow-right"></i> Projects</a>
           <a href="#contact" class="links"><i class="fas fa-arrow-right"></i> Contact</a>
         </div>
 
         <div class="box">
           <h3>Contact Info</h3>
-          <p><i class="fas fa-phone"></i> +91 77040 30704</p>
-          <p><i class="fas fa-envelope"></i> shivamkumarsingh25032000@gmail.com</p>
+          <p><i class="fas fa-phone"></i> +91 77040 30704 <button class="copy-btn" onclick="copyToClipboard('+917704030704', this)" title="Copy Phone Number"><i class="far fa-copy"></i></button></p>
+          <p><i class="fas fa-envelope"></i> shivamkumarsingh25032000@gmail.com <button class="copy-btn" onclick="copyToClipboard('shivamkumarsingh25032000@gmail.com', this)" title="Copy Email Address"><i class="far fa-copy"></i></button></p>
           <p><i class="fas fa-map-marker-alt"></i> Chennai, India</p>
         </div>
       </div>
@@ -652,6 +920,46 @@
         <h3 id="modal-title">Success!</h3>
         <p id="modal-message">Your message has been sent successfully.</p>
         <button id="close-modal-btn">Close</button>
+      </div>
+    </div>
+
+    <!-- Architecture Modal -->
+    <div id="arch-modal" class="modal-overlay">
+      <div class="modal-content arch-modal-content">
+        <div class="modal-header">
+          <h3 id="arch-modal-title"><i class="fas fa-sitemap"></i> System Architecture</h3>
+          <button class="close-arch-btn" onclick="closeArchModal()">&times;</button>
+        </div>
+        <div class="arch-body" id="arch-modal-body">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Connect Modal -->
+    <div id="connect-modal" class="modal-overlay">
+      <div class="modal-content connect-modal-content">
+        <div class="modal-header">
+          <h3><i class="fas fa-paper-plane"></i> Quick Connect with Shivam</h3>
+          <button class="close-arch-btn" onclick="closeConnectModal()">&times;</button>
+        </div>
+        <div class="connect-options">
+          <a href="mailto:shivamkumarsingh25032000@gmail.com" class="connect-option-btn email">
+            <i class="fas fa-envelope"></i> Send Email Direct
+          </a>
+          <a href="tel:+917704030704" class="connect-option-btn phone">
+            <i class="fas fa-phone-alt"></i> Call +91 77040 30704
+          </a>
+          <a href="https://www.linkedin.com/in/shivam-kumar-singh-349170197/" target="_blank" class="connect-option-btn linkedin">
+            <i class="fab fa-linkedin"></i> Connect on LinkedIn
+          </a>
+          <a href="https://github.com/Shivam25032000" target="_blank" class="connect-option-btn github">
+            <i class="fab fa-github"></i> Follow on GitHub
+          </a>
+          <a href="./assets/resume/my_resume.pdf" target="_blank" download="Shivam_Kumar_Singh_Resume.pdf" class="connect-option-btn resume">
+            <i class="fas fa-file-download"></i> Download Resume PDF
+          </a>
+        </div>
       </div>
     </div>
 
