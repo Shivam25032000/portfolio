@@ -453,7 +453,7 @@ header .navbar ul li a:hover {
 
 .about .row {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 5rem;
   flex-wrap: wrap;
 }
